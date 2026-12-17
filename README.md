@@ -5,13 +5,7 @@
 
 An interactive, fully formula-driven Excel analytics solution that turns **190,757 transaction-level sales lines** into a one-page management dashboard covering revenue, growth, seasonality, portfolio mix, brand and SKU rankings, promotion effectiveness and supply-chain health.
 
-![Excel](https://img.shields.io/badge/Microsoft%20Excel-Dashboard-217346?logo=microsoftexcel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Validation-3776AB?logo=python&logoColor=white)
-![Rows](https://img.shields.io/badge/Records-190%2C757-1F3864)
-![Formulas](https://img.shields.io/badge/Live%20formulas-580-2E75B6)
-![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-![Dashboard overview](assets/images/dashboard_overview.png)
 
 </div>
 
